@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+frontend/dist/
+backend/public/build/
+backend/public/hot
+
+# Environment & secrets
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+backend/.env.backup
+backend/.env.production
+
+# Local databases & logs
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+!backend/storage/framework/cache/data/.gitignore
+!backend/storage/framework/sessions/.gitignore
+!backend/storage/framework/views/.gitignore
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bak
